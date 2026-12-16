@@ -1,6 +1,6 @@
 module github.com/nais/kolide-event-handler
 
-go 1.26.11
+go 1.26
 
 tool (
 	github.com/securego/gosec/v2/cmd/gosec
